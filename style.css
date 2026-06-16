@@ -1,0 +1,56 @@
+body {
+    background-color: #222;
+    color: white;
+    padding: auto;
+}
+
+tr {
+    vertical-align: top;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin: 0;
+}
+
+td.sec {
+    padding: 2em;
+}
+
+.sec {
+    border: 1px solid transparent;
+}
+
+tr#contents {
+    
+}
+
+td.role {
+    color: red;
+}
+
+table.team {
+    border: 1px solid white;
+    td { padding: 1em; }
+    margin-bottom: 1em;
+}
+
+a {
+    color: red;
+}
+
+#main {
+    width: 60%;
+}
+
+#nav, #side {
+    width: 20%;
+}
+
+img.logo {
+    width: auto;
+    height: 400px;
+}
